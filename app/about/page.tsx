@@ -1,6 +1,5 @@
 import Image from "next/image";
 import aboutImg from "../../public/about.png";
-import watermarkImg from "../../public/watermark.png";
 
 const benefits = [
   {
